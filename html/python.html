@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .header {
+        background-color: #ffeb66;
+        padding: 20px;
+        text-align: left;
+        font-size: 15px;
+        color: white;
+        display: flex;
+      }
+      .dot {
+        height: 25px;
+        width: 25px;
+        background-color: #ffeb66;
+        border-radius: 50%;
+        display: inline-block;
+        color: black;
+        font-size: 20px;
+        text-align: center;
+        border-color: gray;
+        border-style: solid;
+        border-width: 1px;
+      }
+      .search {
+        display: inline-block;
+        margin-left: 20px;
+        border : 1px gray solid;
+      }
+      .search input {
+        border: none;
+        outline : none;
+        background: transparent; /* Trong suot , khong co mau*/
+      }
+
+      .circle {
+        height: 25px;
+        width: 25px;
+        background-color: #ffeb66;
+        border-radius: 50%;
+        display: inline-block;
+        color: black;
+        font-size: 20px;
+        text-align: center;
+        border-color: gray;
+        border-style: solid;
+        border-width: 1px;
+        margin-right: 5px;
+      }
+      .center {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+      } 
+
+      .right {
+        align-items: center;
+        margin-left: auto;
+        display: flex;
+        gap: 10px; /* khoang cách giữa các hình vuông */
+      }
+      .square { 
+        height: 25px;
+        width: 25px;
+        background-color: #ffeb66;
+        color: black;
+        font-size: 20px;
+        border : 1px gray solid;
+      }
+      .flag {
+        height: 25px;
+        width: 25px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: red;
+        color: yellow;
+        font-size: 20px;
+        border : 2px gray solid;
+      }
+      .cover {
+        height: 100px;
+        width: 70%;
+        background-color: #ffeb66;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 20px auto; /* canh giua trang */
+        border : 2px gray solid;
+       
+      }
+      .star-box {
+        width: 80%;
+        max-width: 900px;
+        min-width: 500px;
+        height: 100px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 60px;
+      }
+
+      .star-box span {
+        font-size: 100px;
+        color:gold;
+      } 
+
+      .profile {
+        align-items: center;
+        display: flex;
+        padding : 10px;  /* khoang cach giua avatar va vien ngoai */
+        position: relative; /* de co the dat vi tri tuy y cho avatar */
+      }
+      .avatar {
+        height: 100px;
+        width: 100px;
+        background-color: red;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 50px;
+        color: yellow;
+        border : 2px gray solid;
+        margin-top: -50px; /* di chuyen avatar len tren */
+        margin-left: 230px;
+      }
+      .info {
+        margin-left: 350px;
+       margin-top: -85px;
+      }
+      .info h2 {
+        margin: 0;
+      }
+      .info p {
+        margin: 5px 0 ;
+        color: gray;
+      }
+
+      .action {
+        margin-left: 900px;
+        margin-top: -50px;
+      }
+      .action button {
+        background-color: gold;
+        border: 1px solid gray;
+        color: black;
+        padding: 10px 20px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        cursor: pointer;
+        margin-left: 100px;
+        width: 235px;
+      }
+      .action p {
+        margin-top: 10px;
+        color: gray;
+        margin-left: 100px;
+      }
+
+      .menu{
+        display: flex;
+        justify-content: space-around; 
+        align-items: center;
+        padding: 10px 20px;
+        border-top: 1px solid #ccc;
+      }
+      .menu-left span {
+        margin-right: 20px;
+        font-weight: bold;
+        cursor: pointer;;
+      }
+      .menu-left span[active="active"] {
+        color: aqua;
+      }
+      .menu-right button {
+        margin-left: 10px;
+        padding: 5px 10px;
+        cursor: pointer;
+        background-color: gold;
+      }
+      .like {
+        background-color: gold;
+       padding: 5px 10px;
+        color: black;
+        font-weight: bold;
+        ;
+      }
+      .like1 {
+        background-color: gold;
+       padding: 5px 10px;
+        color: yellow;
+        font-weight: bold;
+        ;
+      }
+
+      
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <span class="dot">F</span>
+
+      <div class="search">
+        <input type="text" placeholder="Search..." />
+      </div>
+
+      <div class="center">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+      </div>
+
+      <div class="right">
+        <div class="square"></div>
+        <div class="square"></div>
+        <div class="square"></div>
+        <div class="flag">★</div>
+      </div>
+    </div>
+
+    <div class="cover">
+      <div class="star-box">
+        <span>★</span>
+        <span>★</span>
+        <span>★</span>
+        <span>★</span>
+        <span>★</span>
+        <span>★</span>
+      </div>
+    </div>
+    
+    <div class="profile">
+      <div class="avatar">★</div>
+    </div>
+
+    <div class="info">
+      <h2>Python</h2>
+      <p>@pythonlang - Interest</p>
+    </div>
+
+
+    <div class="action">
+      <button><i class="fa fa-envelope"></i>Send messenger</button>
+      <p>Hi , please let us know we can help</p>
+    </div>
+
+    <div class="menu">
+<div class="menu-left">
+      <span active="active">Python</span>
+      <span>Python</span>
+      <span>Python ▼</span>
+    </div>
+
+    <div class="menu-right">
+      <button class="like">Like</button>
+      <button class="like1">★</button>
+      <button>•••</button>
+    </div>
+
+    </div>
+  
+
+    </div>
+  </body>
+</html>
