@@ -1,0 +1,88 @@
+.img img{
+    width: 45px;
+    height: 45px;
+}
+.nav-right{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.nav-right button{
+    width: 48px;
+    height: 48px;
+}
+.Sidebar{
+    height: 100%;
+    position: fixed;
+    background-color: #fff;
+    overflow-y: scroll;
+    scrollbar-color: white white;
+}
+.col-sm-6{
+    display: flex;
+    justify-content: space-between;
+}
+.search-bar{
+    width: 90%;
+}
+.search-bar input{
+    border-radius: 20px 0 0 20px;
+}
+.search-bar button{
+    border-radius: 0 20px 20px 0;
+    width: 10%;
+}
+.mic button{
+    width: 45px;
+    height: 45px;
+}
+.scrolling-wrapper {
+    overflow-x: auto;
+    white-space: nowrap;
+    position: fixed;
+    width: 1200px;
+    margin-left: 232px;
+    background-color: #fff;
+    scrollbar-color: white white;
+    margin-bottom: 1px;
+}
+.scrolling-wrapper .nav-link {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-right: 5px;
+    border-radius: 20px;
+    background-color: #f8f9fa;
+    color: #000;
+    font-weight: 500;
+}
+.scrolling-wrapper .nav-link.active {
+    background-color: #000;
+    color: #fff;
+}
+.row{
+    background-color: white;
+    align-items: baseline;
+}
+.col img{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+.infor{
+    display: flex;
+}
+.add-mr .col{
+    margin-top: 30px;   
+}
+.content-mg{
+    margin-left: 250px;
+    margin-top: 70px;
+}
+.body{
+    overflow:hidden ;
+}
+.bd-vid iframe{
+    border-radius: 10px;
+}
+
+

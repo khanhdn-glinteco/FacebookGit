@@ -1,0 +1,194 @@
+* {
+    box-sizing: border-box;
+    /* tinh ca padding + border vao width/height */
+    margin: 0;
+    /* xoa margin mac dinh trinh duyet */
+    padding: 0;
+    /* xoa padding mac dinh */
+    font-family: Arial, sans-serif;
+    /* font mac dinh cho toan trang */
+}
+
+.header {
+    display: flex;
+    /* sap xep cac phan tu theo hang ngang */
+    align-items: center;
+    /* can giua theo chieu doc */
+    justify-content: space-between;
+    /* day deu trai - giua - phai */
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+    position: fixed;
+    /* co dinh header tren cung */
+    top: 0;
+    left: 0;
+    width: 100%;
+    /* chiem het chieu ngang */
+    background-color: #fff;
+    /* nen trang de khong bi trong suot */
+    z-index: 1000;
+    /* dam bao nam tren sidebar */
+}
+
+.left {
+    display: flex;
+    /* sap xep icon va logo theo hang ngang */
+    align-items: center;
+    gap: 10px;
+    /* khoang cach giua cac phan tu */
+}
+
+.fa-bars {
+    font-size: 24px;
+    /* kich thuoc icon menu */
+    cursor: pointer;
+    /* hien con tro bam */
+}
+
+.fa-youtube-play {
+    font-size: 28px;
+    /* kich thuoc icon youtube */
+    color: red;
+    /* mau do giong youtube */
+}
+
+.logo-text {
+    font-size: 20px;
+    /* kich thuoc chu logo */
+    font-weight: bold;
+    /* in dam chu */
+}
+
+.center {
+    flex-grow: 1;
+    /* chiem het khoang trong con lai */
+    display: flex;
+    justify-content: center;
+    /* can giua thanh search */
+    margin-left: 200px;
+    /* day sang phai tranh sidebar */
+}
+
+.center input {
+    width: 500px;
+    /* do rong o search */
+    padding: 6px 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: auto;
+    /* day button search sang phai */
+}
+
+.center button {
+    padding: 6px 12px;
+    font-size: 16px;
+    border: none;
+    background-color: #f8f8f8;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-right: 350px;
+    /* can chinh khoang cach */
+}
+
+.sidebar .menu {
+    width: 100%;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 10px;
+}
+
+.avatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+}
+
+.sidebar {
+    height: 100%;
+    position: fixed;
+    background-color: #fff;
+    overflow-y: scroll;
+    scrollbar-color: white white;
+    padding-top: 40px;
+}
+
+.sidebar .avatar:hover {
+    transform: scale(1.1);
+    /* phong to nhe khi hover */
+    transition: transform 0.2s;
+}
+
+.sidebar .avatar button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+}
+
+.sidebar-content {
+    width: 240px;
+    padding: 20px;
+    border-right: 1px solid #ccc;
+    height: 100vh;
+}
+
+.sidebar-content::-webkit-scrollbar {
+    width: 6px;
+    /* do rong thanh scroll */
+}
+
+.sidebar-content::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.2);
+    /* mau thanh keo */
+    border-radius: 3px;
+    /* bo goc tron */
+}
+
+.sidebar-content::-webkit-scrollbar-track {
+    background-color: transparent;
+    /* nen trong */
+}
+
+.sidebar .menu:hover {
+    background-color: #e0e0e0;
+    /* doi mau khi hover menu */
+}
+
+.sidebar .channel {
+    margin-top: 10px;
+    display: flex;
+    /* avatar va ten kenh nam ngang */
+    align-items: center;
+    padding: 8px 10px;
+    border-radius: 8px;
+}
+
+.sidebar .channel:hover {
+    background-color: #e0e0e0;
+    /* hover channel */
+}
+
+.section-title {
+    font-weight: bold;
+    /* in dam tieu de */
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.h5 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.right {
+    display: flex;
+    /* cac icon ben phai nam ngang */
+    align-items: center;
+    gap: 30px;
+    /* khoang cach giua icon */
+    margin-right: 10px;
+}
