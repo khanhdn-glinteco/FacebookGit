@@ -1,138 +1,209 @@
+* {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+}
+
 .topnav {
-        background-color: #f1f1f1;
-        display: flex;
-        align-items: center;
-        padding: 14px 16px;
-        border-bottom: 1px solid #ddd;
-      }
-      .topnav a {
-        padding: 14px 20px;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-      }
+  background-color: #f1f1f1;
+  display: flex;
+  align-items: center;
+  padding: 14px 16px;
+  border-bottom: 1px solid #ddd;
+  height: 50px;
+  filter: drop-shadow(8px 8px 10px);
 
-      .gallery {
-        margin-left: 290px;
-        position: relative;
-        width: 940px;
-        margin-bottom: 100px; /* Thêm khoảng cách dưới ảnh để chứa avatar */
-      }
+}
 
-      .container {
-        display: flex;
-        gap: 40px;
-        margin-left: 270px;
-      }
+.topnav a {
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
 
-      .container button {
-        width: 50px;
-        height: 50px;
-        border: none;
-        border-radius: 50%;
-        color: black;
-        font-size: 20px;
-      }
+.gallery {
+  margin-left: 290px;
+  position: relative;
+  width: 940px;
+  margin-bottom: 100px;
+  /* Thêm khoảng cách dưới ảnh để chứa avatar */
 
-      /* Button styles */
-      .actions {
-        width: 940px;
-        margin: 10px auto; /* Can giua trang */
-        margin-top: -70px; /* Di chuyển lên gần phần ảnh hơn */
-        gap: 8px; /* Khoảng cách giữa các nút */
-        justify-content: flex-end;
-        display: flex;
-        margin-left: 250px;
-      }
+}
 
-      .profile-info {
-        margin-left: 450px;
-        margin-top: -90px;
-      }
+.container {
+  display: flex;
+  gap: 50px;
+  margin-left: 270px;
+  font-size: 20px;
 
-      .avatar {
-        height: 100px;
-        width: 100px;
-        background-color: red;
-        border-radius: 50%;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        font-size: 50px;
-        color: yellow;
-        border: 2px gray solid;
-        margin-top: -20px; /* di chuyen avatar len tren */
-        margin-left: 40px;
+}
 
-        position: absolute;
-        bottom: -80px;
-      }
+.container button {
+  width: 50px;
+  height: 50px;
+  border: none;
 
-      .actions .congcu {
-        background-color: blue;
-        color: white;
-        border: none;
-        padding: 10px 20px;
-        text-align: center;
-        text-decoration: none;
-        display: inline-block;
-        font-size: 16px;
-        margin-right: 10px;
-        cursor: pointer;
-      }
-      .actions .congcu1 {
-        background-color: gray;
-        color: white;
-        border: none;
-        padding: 10px 20px;
-        text-align: center;
-        text-decoration: none;
-        display: inline-block;
-        font-size: 16px;
-        margin-right: 10px;
-        cursor: pointer;
-      }
-      .anhbia {
-        position: absolute;
-        bottom: 10px;
-        right: 10px;
-        padding: 8px 12px;
-        background-color: white(0, 0, 0, 0.5);
-        color: black;
-        border: none;
-        cursor: pointer;
-      }
-      .congcu2 {
-        background-color: #d3d3d3;
-        color: black;
-        border: none;
-        padding: 10px 15px;
-        text-align: center;
-        text-decoration: none;
-        display: inline-block; 
-        font-size: 16px;
-        margin-right: 20px;
-        cursor: pointer;
-        justify-content: flex-end;
-      }
-      .congcu2 i {
-        font-size: 20px;
-      }
-      .actions1 {
-        display: flex;
-        margin-left: auto;
-        gap: 10px;
-      }
-      .congcu3 {
-        background-color: red;
-        color: yellow;
-        border: none;
-        padding: 10px 15px;
-        text-align: center;
-        text-decoration: none;
-        display: inline-block; 
-        font-size: 20px;
-        margin-right: 0px;
-        cursor: pointer;
-        justify-content: flex-end;
-      }
+  color: black;
+  font-size: 20px;
+
+}
+
+/* Button styles */
+.actions {
+  width: 940px;
+  margin: 10px auto;
+  /* Can giua trang */
+  margin-top: -50px;
+  /* Di chuyển lên gần phần ảnh hơn */
+  gap: 8px;
+  /* Khoảng cách giữa các nút */
+  justify-content: flex-end;
+  display: flex;
+  margin-left: 250px;
+}
+
+.profile-info {
+  margin-left: 450px;
+  margin-top: -90px;
+}
+
+.avatar {
+  height: 100px;
+  width: 100px;
+  background-color: red;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  color: yellow;
+  border: 2px gray solid;
+  margin-top: -20px;
+  /* di chuyen avatar len tren */
+  margin-left: 40px;
+
+  position: absolute;
+  bottom: -80px;
+}
+
+.actions .congcu {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 13px;
+  margin-right: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 50px;
+}
+
+.actions .congcu1 {
+  background-color: gray;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 13px;
+  margin-right: 10px;
+  cursor: pointer;
+  border-radius: 50px;
+  font-weight: bold;
+}
+
+.anhbia {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  padding: 8px 12px;
+  background-color: white(0, 0, 0, 0.5);
+  color: black;
+  border: none;
+  cursor: pointer;
+  border-radius: 50px;
+}
+
+.congcu2 {
+  background-color: #d3d3d3;
+  color: black;
+  border: none;
+  padding: 10px 15px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin-right: 20px;
+  cursor: pointer;
+  justify-content: flex-end;
+  border-radius: 50%;
+
+}
+
+.congcu2 i {
+  font-size: 20px;
+}
+
+.container button:hover {
+  background-color: #b0b0b0;
+}
+
+.actions1 {
+  display: flex;
+  margin-left: auto;
+  gap: 10px;
+}
+
+.congcu3 {
+  background-color: red;
+  color: yellow;
+  border: none;
+  padding: 10px 15px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 20px;
+  margin-right: 0px;
+  cursor: pointer;
+  justify-content: flex-end;
+  border-radius: 50%;
+}
+
+.actions1 .congcu2:hover {
+  background-color: #b0b0b0;
+}
+
+.actions1 .congcu3:hover {
+  background-color: #b0b0b0;
+}
+.search-box{
+  position: relative;
+  display: inline-block;
+}
+.search-box i {
+  position: absolute;
+  left: 15px;
+  top : 50%; 
+  transform: translateY(-50%);
+  color: #65676b;
+  font-size : 16px;
+}
+.search-box input {
+  width: 240px;
+  height: 40px;
+  padding-left: 40px;
+  border-radius: 50px;
+  border: none;
+  background-color: whitesmoke; 
+  outline: none;
+  font-size: 14px;
+}
+
